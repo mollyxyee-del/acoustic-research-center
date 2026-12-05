@@ -1,21 +1,37 @@
 import { loadNotionData } from "./notion-data.js";
 
+function displayDate(value) {
+  const text = (value || "").trim();
+  if (!text || /^[—–-]+$/.test(text)) return "";
+  return text;
+}
+
+function renderEntry(item) {
+  const description = `<span class="research-entry__description">${escapeHtml(item.description || "")}</span>`;
+  const person = escapeHtml(item.person || "");
+  const date = escapeHtml(displayDate(item.date));
+
+  return `<li>
+            <a class="research-entry" href="${escapeAttr(item.href || "#")}" rel="noopener noreferrer">
+              <span class="research-entry__title">${escapeHtml(item.title)}</span>
+              ${description}
+              <span class="research-entry__person">${person}</span>
+              <span class="research-entry__date">${date}</span>
+            </a>
+          </li>`;
+}
+
 function renderSections(sections) {
   return sections
     .map((section) => {
-      const links = section.items
-        .map(
-          (item) =>
-            `<li><a href="${escapeAttr(item.href)}" rel="noopener noreferrer">${escapeHtml(item.title)}</a></li>`
-        )
-        .join("\n          ");
+      const links = section.items.map(renderEntry).join("\n          ");
 
       const blurb = section.blurb
-        ? `<p>${escapeHtml(section.blurb)}</p>`
+        ? `<p class="section-blurb">${escapeHtml(section.blurb)}</p>`
         : "";
 
       return `<section class="research-section" id="${escapeAttr(section.id)}">
-        <div>
+        <div class="research-section__intro">
           <h2 class="section-heading">${escapeHtml(section.type)}</h2>
           ${blurb}
         </div>

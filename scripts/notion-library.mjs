@@ -36,6 +36,31 @@ export function urlFromProperty(prop) {
   return "";
 }
 
+function plainFromRichText(prop) {
+  if (!prop || prop.type !== "rich_text") return "";
+  return prop.rich_text.map((part) => part.plain_text).join("").trim();
+}
+
+function personFromProperty(prop) {
+  if (!prop) return "";
+  if (prop.type === "rich_text") return plainFromRichText(prop);
+  if (prop.type === "people") {
+    return prop.people
+      .map((person) => (person.name || "").trim())
+      .filter(Boolean)
+      .join(", ");
+  }
+  return "";
+}
+
+function dateFromProperty(prop) {
+  if (!prop) return "";
+  if (prop.type === "rich_text") return plainFromRichText(prop);
+  if (prop.type === "number" && prop.number != null) return String(prop.number);
+  if (prop.type === "date" && prop.date?.start) return prop.date.start;
+  return "";
+}
+
 export function typesFromProperty(prop) {
   if (!prop) return [];
   if (prop.type === "select" && prop.select?.name) return [prop.select.name];
@@ -57,12 +82,40 @@ export function parseNotionPage(page) {
     "multi_select"
   );
   const linkProp = findProperty(props, ["link", "Link", "url", "URL"], "url", "rich_text");
+  const descriptionProp = findProperty(
+    props,
+    ["description", "Description"],
+    "rich_text"
+  );
+  const personProp = findProperty(
+    props,
+    [
+      "research group / person",
+      "research group/person",
+      "person",
+      "Person",
+      "author",
+      "Author",
+    ],
+    "rich_text",
+    "people"
+  );
+  const dateProp = findProperty(
+    props,
+    ["year", "Year", "date", "Date"],
+    "rich_text",
+    "date",
+    "number"
+  );
 
   const title = plainFromTitle(titleProp);
   const href = urlFromProperty(linkProp);
   const types = typesFromProperty(typeProp);
+  const description = plainFromRichText(descriptionProp);
+  const person = personFromProperty(personProp);
+  const date = dateFromProperty(dateProp);
 
-  return { title, href, types };
+  return { title, href, types, description, person, date };
 }
 
 export function sectionBlurb(typeName, copyByType) {
@@ -92,7 +145,7 @@ export function buildLibraryFromPages(
   const fallbackOrder = [];
 
   for (const page of pages) {
-    const { title, href, types } = parseNotionPage(page);
+    const { title, href, types, description, person, date } = parseNotionPage(page);
     if (!title) continue;
 
     const sectionTypes = types.length ? types : ["Uncategorized"];
@@ -106,6 +159,9 @@ export function buildLibraryFromPages(
       sectionMap.get(typeName).push({
         title,
         href: href || "#",
+        description: description || "",
+        person: person || "",
+        date: date || "",
       });
     }
   }
