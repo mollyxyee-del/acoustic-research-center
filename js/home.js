@@ -78,7 +78,7 @@ function initHome() {
   };
 
   TOPICS.forEach((topic) => {
-    const researchHref = `research.html#${topic.id}`;
+    const researchHref = `/#${topic.id}`;
 
     if (mobile) {
       const link = document.createElement("a");

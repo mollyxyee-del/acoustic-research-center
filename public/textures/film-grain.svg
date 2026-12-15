@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="4" seed="23" stitchTiles="stitch" result="fine" />
+    <feColorMatrix in="fine" type="matrix"
+      values="1 0 0 0 0
+              0 1 0 0 0
+              0 0 1 0 0
+              0 0 0 0.55 0" result="alpha" />
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="61" stitchTiles="stitch" result="blob" />
+    <feColorMatrix in="blob" type="matrix"
+      values="1 0 0 0 0
+              0 1 0 0 0
+              0 0 1 0 0
+              0 0 0 0.35 0" result="blobA" />
+    <feBlend in="alpha" in2="blobA" mode="screen" />
+  </filter>
+  <rect width="100%" height="100%" filter="url(#grain)" />
+</svg>
