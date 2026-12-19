@@ -1,0 +1,831 @@
+{
+  "updatedAt": "2026-12-05T05:02:38.507Z",
+  "sections": [
+    {
+      "id": "sound-system-archival",
+      "type": "Sound system archival",
+      "blurb": "Compilation of the histories, builders, and movements behind sound system culture",
+      "items": [
+        {
+          "title": "AACM members' papers",
+          "href": "https://explore.chicagocollections.org/marcxml/chicagohistory/30/959d25c/",
+          "description": "Papers, photographs, and records document the Chicago musician collective and its work since 1965.",
+          "person": "Association for the Advancement of Creative Musicians (AACM); University of Chicago; Chicago History Museum",
+          "date": "Collective founded 1965"
+        },
+        {
+          "title": "Aadam Jacobs Collection",
+          "href": "https://gizmodo.com/turns-out-home-taping-wasnt-killing-music-after-all-2000744052",
+          "description": "Hundreds of Chicago shows taped since 1984 are being digitized and made freely available through the Internet Archive.",
+          "person": "Aadam Jacobs; Internet Archive",
+          "date": "Since 1984"
+        },
+        {
+          "title": "Arthur Freedman Collection",
+          "href": "https://harvardfilmarchive.org/collections/arthur-freedman-collection",
+          "description": "Decades of Boston punk show recordings; Harvard is crowdsourcing setlists and permissions from the scene.",
+          "person": "Arthur Freedman; Harvard Film Archive",
+          "date": "Late 1970s onward"
+        },
+        {
+          "title": "Bass Culture",
+          "href": "https://westminsterresearch.westminster.ac.uk/portfolio/qqvqz/bass-culture",
+          "description": "Oral history and online resource documenting Jamaican-influenced music in the UK, including sound system culture.",
+          "person": "Bass Culture; University of Westminster",
+          "date": "Exhibition 2018"
+        },
+        {
+          "title": "David Mancuso / The Loft",
+          "href": "https://ra.co/podcast/859",
+          "description": "New York dance party centered on an audiophile system played at moderate volume; the system is documented as part of the culture.",
+          "person": "David Mancuso; The Loft",
+          "date": "Parties from 1970"
+        },
+        {
+          "title": "Detroit Sound Conservancy",
+          "href": "https://detroitsound.org/about/",
+          "description": "Community nonprofit documenting Detroit music history, including Club Heaven, United Sound Systems, and rave flyers.",
+          "person": "Detroit Sound Conservancy",
+          "date": "Founded 2012"
+        },
+        {
+          "title": "GoNightclubbing (Pat Ivers and Emily Armstrong)",
+          "href": "https://en.wikipedia.org/wiki/GoNightclubbing",
+          "description": "Artist-run video record of New York's Downtown punk scene; some tapes were lost before preservation.",
+          "person": "Pat Ivers; Emily Armstrong; GoNightclubbing",
+          "date": "Late 1970s"
+        },
+        {
+          "title": "Julian Henriques — Sonic Street Technologies",
+          "href": "https://sonic-street-technologies.com/?p=493",
+          "description": "Studies Jamaican reggae sound systems as street technologies, including the engineers who design and build them; the project also covers Latin American systems.",
+          "person": "Julian Henriques; Sonic Street Technologies",
+          "date": "—"
+        },
+        {
+          "title": "Juma Sultan / Studio We archive",
+          "href": "https://findingaids.library.columbia.edu/ead/nnc-rb/ldpd_12305042",
+          "description": "Archive of loft-jazz recordings, flyers, and organizing papers from Studio We and other Lower Manhattan spaces.",
+          "person": "Juma Sultan; Studio We; Columbia University",
+          "date": "1970s"
+        },
+        {
+          "title": "Larry Levan and Mel Cheren Collection on the Paradise Garage",
+          "href": "https://findingaids.library.nyu.edu/fales/mss_483",
+          "description": "NYU Fales collection preserves scrapbooks, posters, and the Paradise Garage's original sign.",
+          "person": "Larry Levan; Mel Cheren; NYU Fales Library",
+          "date": "Club 1977–1987"
+        },
+        {
+          "title": "Mykaell Riley — Bass Culture and the Black Music Research Unit",
+          "href": "https://www.westminster.ac.uk/about-us/our-people/directory/riley-mykaell",
+          "description": "AHRC-funded oral history and archive of Jamaican-influenced music in the UK, including sound system culture.",
+          "person": "Mykaell Riley; Bass Culture; Black Music Research Unit, University of Westminster",
+          "date": "Exhibition 2018"
+        },
+        {
+          "title": "Reggae Fashion Museum Sound System Archive",
+          "href": "https://www.reggaefashionmuseum.com/sound-system-archive/",
+          "description": "Profiles combine histories of sound system crews and clashes with technical information about speaker-box design.",
+          "person": "Reggae Fashion Museum",
+          "date": "—"
+        },
+        {
+          "title": "Sacramento Music Archive",
+          "href": "https://www.kqed.org/arts/13979518/sacramento-music-archive-shayne-stacy-punk-metal-cassettes-vhs-demos-concerts",
+          "description": "Community collection of underground show recordings on tape and VHS, with other tapers contributing materials.",
+          "person": "Sacramento Music Archive; Shayne Stacy",
+          "date": "—"
+        },
+        {
+          "title": "Sam Rivers / Studio Rivbea archive",
+          "href": "https://library.pitt.edu/node/956",
+          "description": "Artist-run loft-jazz archive with recordings, scores, tapes, posters, and business records, later developed as a label archive series.",
+          "person": "Sam Rivers; Studio Rivbea",
+          "date": "1970s"
+        },
+        {
+          "title": "Sonic Street Technologies video archive",
+          "href": "https://sonic-street-technologies.com/introducing-the-sst-video-archive/",
+          "description": "Video archive of interviews with sound system operators, designed around principles for an inclusive archive.",
+          "person": "Sonic Street Technologies",
+          "date": "—"
+        },
+        {
+          "title": "Sound System Culture",
+          "href": "https://www.examinerlive.co.uk/news/west-yorkshire-news/new-kirklees-project-traces-jamaican-4939618",
+          "description": "Huddersfield community heritage project combining oral histories, a rebuilt heritage HiFi system, a book, film, and exhibition.",
+          "person": "Kirklees community heritage project; Sound System Culture",
+          "date": "Mid-2010s"
+        },
+        {
+          "title": "Sound System Outernational",
+          "href": "https://www.gold.ac.uk/media-communications/staff/henriques",
+          "description": "Practice-as-research group that holds sound system events and research sessions.",
+          "person": "Julian Henriques; Sound System Outernational, Goldsmiths",
+          "date": "—"
+        },
+        {
+          "title": "The Mixtape Museum",
+          "href": "https://news.columbia.edu/node/2090",
+          "description": "Community archive of hip-hop mixtapes, cassettes, and stories, grown from a Brooklyn apartment collection.",
+          "person": "The Mixtape Museum; Columbia Community Scholar program",
+          "date": "—"
+        }
+      ]
+    },
+    {
+      "id": "sonic-militarization",
+      "type": "Sonic Militarization",
+      "blurb": "Tracing how acoustic technologies have been developed, deployed, and normalized through conflict and state power.",
+      "items": [
+        {
+          "title": "Development of sound through oil and military - Klipsch’s role",
+          "href": "https://www.klipschmuseum.org/lore/2018/11/28/southwestern-proving-ground-spg",
+          "description": "Paul Klipsch's work links oil prospecting and artillery testing to development of the corner horn and the founding of Klipsch and Associates.",
+          "person": "Paul Klipsch; Southwestern Proving Ground",
+          "date": "1934–1946"
+        },
+        {
+          "title": "Ghost Army sonic deception",
+          "href": "https://www.nationalww2museum.org/war/articles/ghost-army-canvas-and-camouflage",
+          "description": "The 3132 Signal Service Company used prerecorded tank and troop sounds through speakers audible up to 15 miles away, adapting playback to weather and terrain.",
+          "person": "3132 Signal Service Company; Ghost Army",
+          "date": "1944–1945"
+        },
+        {
+          "title": "High frequency speech jammer",
+          "href": "https://arxiv.org/pdf/1202.6106",
+          "description": "A research prototype replays a speaker's voice with a short delay to disrupt speech; it won the 2012 Ig Nobel Prize in acoustics.",
+          "person": "Japanese research prototype; creators not named in the Resource Library",
+          "date": "2012"
+        },
+        {
+          "title": "Lawrence Abu Hamdan / Earshot",
+          "href": "https://earshotngo.substack.com/p/how-sounds-help-solve-crimes",
+          "description": "Audio investigator and artist whose nonprofit analyzes sound for human-rights and environmental cases.",
+          "person": "Lawrence Abu Hamdan; Earshot",
+          "date": "—"
+        },
+        {
+          "title": "LRAD systems",
+          "href": "https://www.nlg.org/?p=4595",
+          "description": "NYPD acquired LRADs before the 2004 Republican National Convention and used one against protesters in 2014; courts later treated the use as force.",
+          "person": "NYPD; plaintiffs in Edrei v. City of New York; Second Circuit",
+          "date": "2004–2018"
+        },
+        {
+          "title": "Morag Josephine Grant on music torture",
+          "href": "https://journals.openedition.org/transposition/494?lang=en",
+          "description": "Research on the history of music torture, from loud music to forced singing.",
+          "person": "Morag Josephine Grant",
+          "date": "—"
+        },
+        {
+          "title": "Music as torture",
+          "href": "https://journal.hkw.de/en/foltern-mit-musik/index.html",
+          "description": "Loud music was used as 'no-touch torture' at detention sites; Reprieve and musicians formed Zero dB to oppose the practice.",
+          "person": "Reprieve; Zero dB; Morag Josephine Grant",
+          "date": "2000s"
+        },
+        {
+          "title": "Operation Wandering Soul (Ghost Tape No. 10)",
+          "href": "https://foreignpolicy.com/2023/09/16/vietnam-war-psyops-ghosts/",
+          "description": "Army PSYOP teams broadcast an echo-processed 'ghost' voice at night from helicopters, boats, and infantry; its effect remains debated.",
+          "person": "U.S. Army 6th PSYOP Battalion",
+          "date": "Vietnam War"
+        },
+        {
+          "title": "Sonic Warfare — Steve Goodman (Kode9)",
+          "href": "#",
+          "description": "Theory of vibration, bass, and power linking sonic warfare to infrasound, ultrasound, and sound system culture.",
+          "person": "Steve Goodman (Kode9)",
+          "date": "2010"
+        },
+        {
+          "title": "Suzanne G. Cusick on music as torture",
+          "href": "https://perpetratorstudies.sites.uu.nl/?p=2574",
+          "description": "Musicological research on music as torture in U.S. detention camps and the concept of acoustic weapons.",
+          "person": "Suzanne G. Cusick; New York University",
+          "date": "2000s onward"
+        }
+      ]
+    },
+    {
+      "id": "sound-laws",
+      "type": "Sound laws",
+      "blurb": "Investigating noise ordinances, suppression, and what gets amplified in public life — and who decides.",
+      "items": [
+        {
+          "title": "#DontMuteDC",
+          "href": "https://www.nbcwashington.com/news/local/go-go-becomes-official-music-of-dc/2220108/?amp=1",
+          "description": "A complaint over go-go music at a Shaw store sparked protests; go-go later became Washington, DC's official music.",
+          "person": "#DontMuteDC organizers; Washington, DC go-go community",
+          "date": "2019–2020"
+        },
+        {
+          "title": "Agent of Change",
+          "href": "https://www.musicvenuetrust.com/2014/09/what-is-agent-of-change-and-why-is-it-important/",
+          "description": "Venue-protection model places soundproofing costs on the party bringing change, such as developers building beside existing venues.",
+          "person": "Music Venue Trust; Victoria, Australia; UK planning policy",
+          "date": "Victoria 2014; later UK"
+        },
+        {
+          "title": "Criminal Justice and Public Order Act 1994, section 63",
+          "href": "https://www.legislation.gov.uk/ukpga/1994/33/section/63",
+          "description": "Lets police in England and Wales break up outdoor raves and seize sound equipment; its definition refers to repetitive beats.",
+          "person": "UK Parliament; police in England and Wales",
+          "date": "1994"
+        },
+        {
+          "title": "Emily Thompson — The Roaring 'Twenties",
+          "href": "https://paw.princeton.edu/article/listening-pitch-past",
+          "description": "Mapped about 600 New York noise complaints from 1926–1933 and wrote The Soundscape of Modernity.",
+          "person": "Emily Thompson; Princeton University",
+          "date": "Book 2002"
+        },
+        {
+          "title": "Jennifer Lynn Stoever / Sounding Out!",
+          "href": "https://soundstudiesblog.com/jennifer-stoever/",
+          "description": "Critical sound studies on race and listening; Stoever wrote The Sonic Color Line and edits Sounding Out!.",
+          "person": "Jennifer Lynn Stoever; Sounding Out!",
+          "date": "Blog since 2009; book 2016"
+        },
+        {
+          "title": "NYC 'Unreasonable noise' — §24-218",
+          "href": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-30850",
+          "description": "Subjective noise standard with no decibel threshold; enforcement judgment can leave room for bias.",
+          "person": "New York City Noise Code §24-218",
+          "date": "In force"
+        },
+        {
+          "title": "NYC Ambient-relative noise limits",
+          "href": "https://www.nyc.gov/assets/dep/downloads/pdf/air/noise/battery-energy-storage-system-memo-noise-code.pdf",
+          "description": "For certain equipment, permitted sound is capped relative to ambient noise levels.",
+          "person": "New York City Department of Environmental Protection",
+          "date": "In force"
+        },
+        {
+          "title": "NYC Cabaret Law",
+          "href": "https://www.npr.org/sections/therecord/2017/09/20/552292586/with-its-no-dancing-law-verging-on-repeal-new-york-legitimizes-its-nightlife",
+          "description": "Banned dancing in bars and clubs without a special license; widely viewed as targeting Harlem jazz clubs and later Latin and gay clubs before repeal.",
+          "person": "New York City; NPR",
+          "date": "1926–2017"
+        },
+        {
+          "title": "NYC Commercial music limit — Noise Code §24-231",
+          "href": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-209184",
+          "description": "NYC commercial music may not exceed 42 dB(A) in a neighbor's home or 45 dB in specified low-frequency bands.",
+          "person": "New York City Noise Code §24-231; Local Law 113 of 2005",
+          "date": "2005; in force"
+        },
+        {
+          "title": "NYC Commercial music penalties",
+          "href": "https://www.nyc.gov/assets/dep/downloads/pdf/air/noise/noise-code-penalty-schedule.pdf",
+          "description": "Noise-code fines range from $3,200–$8,000 for a first violation and may rise to $24,000; a limiter can support a reduction.",
+          "person": "New York City Department of Environmental Protection",
+          "date": "In force"
+        },
+        {
+          "title": "NYC Personal audio in public",
+          "href": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-209185",
+          "description": "Personal audio is unlawful when plainly audible at least 25 feet away on a public right-of-way.",
+          "person": "New York City Noise Code §24-218",
+          "date": "In force"
+        },
+        {
+          "title": "NYPD Sound Device Permit",
+          "href": "https://www.nyclu.org/en/know-your-rights-demonstrating-new-york-city",
+          "description": "Permit required for amplified sound on public property, with restrictions on hours and locations.",
+          "person": "NYPD; New York Civil Liberties Union",
+          "date": "In force"
+        },
+        {
+          "title": "Sonic Insurgency Research Group",
+          "href": "https://hq.creativetime.org/program/sonic-commons-the-glossary/",
+          "description": "Critical sound studies on power and urban noise law, including the Sonic Index glossary and the essay 'Sonic Legal Spaces.'",
+          "person": "Josh Rios; Matt Joynt; Anthony Romero; Sonic Insurgency Research Group",
+          "date": "—"
+        }
+      ]
+    },
+    {
+      "id": "sound-system-research",
+      "type": "Sound system research",
+      "blurb": "Hands-on study of hi-fi infrastructure, club systems, and bespoke electronics built for artists and spaces.",
+      "items": [
+        {
+          "title": "David Mancuso / The Loft",
+          "href": "https://ra.co/podcast/859",
+          "description": "New York dance party centered on an audiophile system played at moderate volume; the system is documented as part of the culture.",
+          "person": "David Mancuso; The Loft",
+          "date": "Parties from 1970"
+        },
+        {
+          "title": "How We Got Loud: Live Sound Mixer Archive",
+          "href": "https://www.howwegotloud.com/live-sound-mixer-archive",
+          "description": "Technical archive with 516 entries on live-sound consoles and mixers; openly described as a work in progress.",
+          "person": "How We Got Loud",
+          "date": "Ongoing"
+        }
+      ]
+    },
+    {
+      "id": "ancient-architectural-knowledge",
+      "type": "Ancient Architectural Knowledge",
+      "blurb": "There are many pieces of evidence that point to ancient civilizations being much more collectively sonically advanced than today's age.",
+      "items": [
+        {
+          "title": "Acoustic analysis of two Hindu temples in Southern India",
+          "href": "https://doi.org/10.1121/10.0027050",
+          "description": "Sine-sweep measurements from 36 source and receiver positions in two UNESCO heritage temples.",
+          "person": "JASA Express Letters; individual authors not named in the Resource Library",
+          "date": "2024"
+        },
+        {
+          "title": "Acoustic investigation of the Ali Qapu music room",
+          "href": "https://medcraveonline.com/JHAAS/acoustic-investigation-of-architectural-spaces-with-an-emphasis-on-traditional-architectural-decorations-the-case-study-of-the-sound-room-of-ali-qapu-palace-.html",
+          "description": "Field study of how the room's form, materials, and traditional decoration affect speech clarity.",
+          "person": "Shaham Asadi; Ali Shokoohi",
+          "date": "2023"
+        },
+        {
+          "title": "Acoustic quality at the Nezam al-Molk dome",
+          "href": "https://jria.iust.ac.ir/article-1-1365-en.html",
+          "description": "Simulation assesses speech clarity and reverberation in a Seljuk-era brick dome.",
+          "person": "Afshinmehr; Ghafary; Zamani",
+          "date": "2021"
+        },
+        {
+          "title": "Acoustical resonances of assorted ancient structures",
+          "href": "https://acoustics.org/pressroom/httpdocs/153rd/wright.html",
+          "description": "Measurements across six British and Irish chambers found resonances from 95–120 Hz; Newgrange measured about 110 Hz.",
+          "person": "Robert Jahn; Paul Devereux; Michael Ibison",
+          "date": "1996"
+        },
+        {
+          "title": "Acoustics at Newgrange",
+          "href": "https://aaronwatson.co.uk/newgrange",
+          "description": "Reports standing waves measured in the Newgrange passage; the predicted Helmholtz resonance did not appear.",
+          "person": "Aaron Watson; David Keating",
+          "date": "2001"
+        },
+        {
+          "title": "Ali Qapu: Persian historical music room",
+          "href": "https://www.ioa.org.uk/system/files/proceedings/h_azad_ali_qapu_persian_historical_music_room.pdf",
+          "description": "Computer model of the stucco muqarnas music room reported nearly constant reverberation from 100 to 3500 Hz.",
+          "person": "Hassan Azad; University of Tehran",
+          "date": "2008"
+        },
+        {
+          "title": "An archaeoacoustic study of the Ħal Saflieni Hypogeum",
+          "href": "https://www.cambridge.org/core/journals/antiquity/article/abs/an-archaeoacoustic-study-of-the-hal-saflieni-hypogeum-on-malta/2B530AEA46DEA5BF04D1C763725B3A34",
+          "description": "Systematic measurements tested earlier claims about the Hypogeum and argued that its acoustics carried ritual power for its builders.",
+          "person": "Rupert Till; Old Temples Study Foundation",
+          "date": "2017"
+        },
+        {
+          "title": "Ancient instruments in the Karmawibhangga reliefs, Borobudur",
+          "href": "https://injourneydestination.id/en/2016/12/07/alat-musik-kuno-pada-sound-of-borobudur-2016/",
+          "description": "Project examines string, wind, and flute-like instruments shown in Borobudur reliefs, building and playing replicas.",
+          "person": "Sound of Borobudur project",
+          "date": "2016 onward"
+        },
+        {
+          "title": "Ancient Mayan Temples",
+          "href": "https://acoustics.org/pressroom/httpdocs/160th/lubman.html",
+          "description": "Research covers the chirped echo at El Castillo, staircase acoustics, the Great Ball Court, and temple sound projection; the quetzal connection remains debated.",
+          "person": "David Lubman; Nico Declercq and colleagues; Francisca Zalaquett's team",
+          "date": "1998 onward"
+        },
+        {
+          "title": "Archaeoacoustics at Edzná",
+          "href": "https://tecscience.tec.mx/en/science-communication/edzna-maya-archaeoacoustics/",
+          "description": "Compares Edzná's Main Plaza and two acropolises; the Great Acropolis favored clarity for smaller, private gatherings.",
+          "person": "Ibarra-Zarate; Alonso-Valerdi; Navas-Reascos; Naal-Ruiz",
+          "date": "Recent"
+        },
+        {
+          "title": "Archaeoacoustics conferences",
+          "href": "https://www.archaeology.wiki/print-article/?print=100425",
+          "description": "International conferences on the sound of ancient temples and monuments, from Malta's Hypogeum to Maya pyramids.",
+          "person": "Old Temples Study Foundation",
+          "date": "From 2014"
+        },
+        {
+          "title": "Architecture and sound: megalithic monuments in Britain",
+          "href": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F37AF50641B26AC288BA756A1C12EA33/S0003598X00088281a.pdf/architecture_and_sound_an_acoustic_analysis_of_megalithic_monuments_in_prehistoric_britain.pdf",
+          "description": "Reports a Helmholtz resonance around 2 Hz at Maeshowe, in the infrasound range.",
+          "person": "Aaron Watson; David Keating",
+          "date": "1999"
+        },
+        {
+          "title": "Artsoundscapes — Margarita Díaz-Andreu",
+          "href": "https://ub.edu/artsoundscapes/past_sounds_abstracts",
+          "description": "Archaeoacoustics project on rock-art sites and sacred landscapes using impulse-response methods.",
+          "person": "Margarita Díaz-Andreu; Artsoundscapes, University of Barcelona",
+          "date": "Late 2010s–2020s"
+        },
+        {
+          "title": "Artsoundscapes multisensory map",
+          "href": "https://www.ub.edu/artsoundscapes/multisensory-map/",
+          "description": "Maps sounds and acoustics of studied rock-art sites worldwide, using approximate locations to protect sensitive sites.",
+          "person": "Artsoundscapes; Margarita Díaz-Andreu",
+          "date": "—"
+        },
+        {
+          "title": "Artsoundscapes schematic rock-art shelters",
+          "href": "https://www.ub.edu/artsoundscapes/about/",
+          "description": "Research tests whether decorated shelters in Italy, France, and Spain were selected for their echoes.",
+          "person": "Artsoundscapes; Margarita Díaz-Andreu",
+          "date": "—"
+        },
+        {
+          "title": "Artsoundscapes test areas — Pin de Simon shelters",
+          "href": "https://www.ub.edu/artsoundscapes/archeoacustica/test-areas/",
+          "description": "Acoustic study of two prehistoric painted shelters 400 metres apart on France's Sainte-Baume ridge.",
+          "person": "Artsoundscapes; Margarita Díaz-Andreu",
+          "date": "—"
+        },
+        {
+          "title": "Borobudur auditory experience and soundscape",
+          "href": "https://talenta.usu.ac.id/ijau/article/view/18259",
+          "description": "Combines field sound measurements at Borobudur with visitor-perception surveys.",
+          "person": "Ola and Kristi; Atma Jaya Yogyakarta",
+          "date": "Recent"
+        },
+        {
+          "title": "Borobudur Temples",
+          "href": "https://borobudur.kemdikbud.go.id/index.php/jurnalkonservasicagarbudaya/article/download/345/249/1166",
+          "description": "Available work documents instruments in the reliefs and visitor soundscapes; measured temple-acoustics research remains an open gap.",
+          "person": "Sound of Borobudur project; Borobudur Conservation Office; Ritsumeikan University and BRIN",
+          "date": "2016 onward; 2024"
+        },
+        {
+          "title": "Chirped echo at El Castillo, Chichén Itzá",
+          "href": "https://acoustics.org/pressroom/httpdocs/160th/lubman.html",
+          "description": "A handclap at El Castillo's staircase returns a chirp resembling the quetzal, a bird sacred to the Maya; intentionality is debated.",
+          "person": "David Lubman",
+          "date": "1998 onward"
+        },
+        {
+          "title": "Damian Murphy / AudioLab and OpenAIR",
+          "href": "#",
+          "description": "Acoustic-heritage work involving impulse-response capture and reconstruction of lost or ruined buildings.",
+          "person": "Damian Murphy; AudioLab, University of York; OpenAIR",
+          "date": "OpenAIR since about 2010"
+        },
+        {
+          "title": "Digital archiving and visualization of Borobudur",
+          "href": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/?p=4750",
+          "description": "3D models of the temple, its foundation, and hidden reliefs may support future acoustic modeling.",
+          "person": "Ritsumeikan University; BRIN",
+          "date": "Ongoing"
+        },
+        {
+          "title": "Heritage acoustics models — Coventry and Westminster",
+          "href": "https://www.york.ac.uk/physics-engineering-technology/research/communication-technologies/projects/heritage-acoustics/",
+          "description": "Computer models of St Michael's Cathedral and St Stephen's Chapel support heritage-acoustics research.",
+          "person": "AudioLab; University of York",
+          "date": "—"
+        },
+        {
+          "title": "How the Chichén Itzá staircase makes the chirp",
+          "href": "https://www.nature.com/news/2004/041213/full/news041213-5.html",
+          "description": "Explains the staircase physics; footsteps also produce a raindrop-like sound, though builders may not have predicted the exact effect.",
+          "person": "Nico Declercq and colleagues; Ghent University",
+          "date": "2004"
+        },
+        {
+          "title": "Huánuco Pampa acoustic survey",
+          "href": "https://vliz.be/imisdocs/publications/318565.pdf",
+          "description": "Survey of the Inca-period central platform (ushnu) as a place for elites to observe and influence activity across the site.",
+          "person": "Miriam Kolar",
+          "date": "2015"
+        },
+        {
+          "title": "Hypogeum",
+          "href": "https://www.um.edu.mt/library/oar/handle/123456789/16630",
+          "description": "Oracle Room studies report resonances at 70 Hz and 114 Hz. Later measurements and 3D modeling examine whether the chamber geometry reinforces these peaks.",
+          "person": "Debertolis, Coimbra, and Eneix; Rupert Till",
+          "date": "c. 3600 BC; studies 2015–2020"
+        },
+        {
+          "title": "Hypogeum frequency spectrum and geometry",
+          "href": "https://arxiv.org/abs/2010.13697",
+          "description": "3D wave simulation reproduces measured resonance peaks from the chambers' geometry, suggesting the builders may have shaped them deliberately.",
+          "person": "Wolfe; Swanson; Rupert Till",
+          "date": "2020"
+        },
+        {
+          "title": "Icons of Sound — auralizations",
+          "href": "https://ccrma.stanford.edu/groups/iconsofsound/auralizations/",
+          "description": "Measured Hagia Sophia's acoustics and recreated them for live concerts through auralization.",
+          "person": "Bissera Pentcheva; Jonathan Abel; Stanford Icons of Sound",
+          "date": "Concerts from 2013"
+        },
+        {
+          "title": "Imam Mosque echo",
+          "href": "https://www.sonicwonders.org/imam-mosque-echo/",
+          "description": "The dome focuses sound between floor and ceiling while glazed tiles reflect strongly, producing a long repeating echo.",
+          "person": "Trevor Cox; University of Salford",
+          "date": "—"
+        },
+        {
+          "title": "Maya archaeoacoustics review",
+          "href": "https://doaj.org/article/bacaf79695364ebda179615c2c6a9654",
+          "description": "Review calls for systematic study of Maya sites and mathematically models the chirp effect.",
+          "person": "Garza; Medina; Padilla; Ramos; Zalaquett",
+          "date": "2008"
+        },
+        {
+          "title": "Maya temples as loudspeakers — Palenque",
+          "href": "https://www.nationalgeographic.com/history/article/101216-maya-acoustics-speakers-audio-sound-archaeology-science",
+          "description": "Research suggests Palenque's plazas and temples may have worked as an unplugged public-address system, possibly enhanced with stucco.",
+          "person": "Francisca Zalaquett's team; UNAM",
+          "date": "2010"
+        },
+        {
+          "title": "Miriam Kolar / Digital Aural Heritage Project",
+          "href": "https://ccrma.stanford.edu/groups/chavin/kolardissertation.html",
+          "description": "Studies Chavín de Huántar gallery and duct acoustics, listening experiments, and the site's Strombus shell horns (pututus).",
+          "person": "Miriam Kolar; Stanford CCRMA; Digital Aural Heritage Project",
+          "date": "PhD 2013"
+        },
+        {
+          "title": "Muqarnas and mortar joints at Jameh Mosque of Yazd",
+          "href": "https://civilica.com/doc/1189192/amp",
+          "description": "Study examines how muqarnas and mortar joints affect acoustic quality at Jameh Mosque of Yazd.",
+          "person": "Samira Safi; Abbas Ghaffari; Nariman Farahza",
+          "date": "2020"
+        },
+        {
+          "title": "Musical instruments on Borobudur reliefs",
+          "href": "https://proceeding.ikj.ac.id/index.php/semnasIKJ/article/download/33/19/133",
+          "description": "Classifies carved Borobudur instruments into four types and discusses their uses.",
+          "person": "Hari Suryanto; Universitas Presiden",
+          "date": "Recent"
+        },
+        {
+          "title": "Musical pillars made of solid granite — Vitthala Temple",
+          "href": "https://physicstoday.aip.org/news/musical-pillars-made-of-solid-granite",
+          "description": "Scientific study found that each granite pillar sounds a different note when struck, with pitch related to its dimensions.",
+          "person": "Anish Kumar and colleagues; Indira Gandhi Centre for Atomic Research",
+          "date": "2008"
+        },
+        {
+          "title": "Rupert Till / Sound Archaeology Research Group",
+          "href": "#",
+          "description": "Archaeoacoustics from Stonehenge to caves, prehistoric ritual sound, and reconstructed ancient instruments; also bridges to electronic dance culture.",
+          "person": "Rupert Till; Sound Archaeology Research Group, University of Huddersfield",
+          "date": "—"
+        },
+        {
+          "title": "Sacred soundscape of Borobudur",
+          "href": "https://borobudur.kemdikbud.go.id/index.php/jurnalkonservasicagarbudaya/article/download/345/249/1166",
+          "description": "Examines how landscape and sound support meditation using sound measurements from the Borobudur Conservation Office.",
+          "person": "Jati Kurniawan; Borobudur Conservation Office",
+          "date": "2024"
+        },
+        {
+          "title": "Sainte-Foy at Conques — sound and image",
+          "href": "https://enchantedimages.stanford.edu/?p=366",
+          "description": "Medieval site discussed in work on sound and image.",
+          "person": "Bissera Pentcheva; Stanford",
+          "date": "—"
+        },
+        {
+          "title": "Songs of the Caves",
+          "href": "https://durham-repository.worktribe.com/OutputFile/1371854",
+          "description": "Impulse-response measurements tested claims that paintings in Spanish caves sit in the most resonant locations.",
+          "person": "Fazenda; Rupert Till and colleagues",
+          "date": "2010s"
+        },
+        {
+          "title": "Songs of the Caves — Cantabrian project",
+          "href": "https://pure.hud.ac.uk/en/projects/songs-of-the-caves-acoustics-and-prehistoric-art-in-cantabrian-ca/",
+          "description": "Project asks whether cave paintings in the Altamira group sit where acoustic effects are strongest.",
+          "person": "Rupert Till; Sound Archaeology Research Group, University of Huddersfield",
+          "date": "—"
+        },
+        {
+          "title": "Sound miracles of the Temple of Heaven",
+          "href": "https://www.stdaily.com/web/English/2026-06/24/content_536705.html",
+          "description": "Reports whisper transmission along the Echo Wall and one, two, and three echoes at the Three Echo Stones; peer-reviewed measurements were still to be found.",
+          "person": "Science and Technology Daily",
+          "date": "2026"
+        },
+        {
+          "title": "Soundtrack for the Great Ball Court, Chichén Itzá",
+          "href": "https://acoustics.org/pressroom/httpdocs/152nd/lubman.html",
+          "description": "Describes a whispering gallery and flutter echoes along the parallel walls, likely used as ritual design features.",
+          "person": "David Lubman",
+          "date": "2006"
+        },
+        {
+          "title": "St Margaret's Church heritage acoustics",
+          "href": "https://eprints.whiterose.ac.uk/85331",
+          "description": "Multi-position measurements and calibrated computer models of York's medieval church.",
+          "person": "Damian Murphy; AudioLab, University of York",
+          "date": "—"
+        },
+        {
+          "title": "St Mary's Abbey reconstruction",
+          "href": "https://www.openair.hosted.york.ac.uk/?p=709",
+          "description": "Virtual reconstruction of the sound of a destroyed medieval abbey in York.",
+          "person": "Damian Murphy; OpenAIR, University of York",
+          "date": "—"
+        },
+        {
+          "title": "Stonehenge acoustic model",
+          "href": "https://eprints.hud.ac.uk/12210/1/Stonehenge_Ritual_Sound.pdf",
+          "description": "Digital acoustic model reconstructs Stonehenge with all its stones in place.",
+          "person": "Rupert Till; Sound Archaeology Research Group, University of Huddersfield",
+          "date": "—"
+        },
+        {
+          "title": "Study of the echo feature in Imam Mosque",
+          "href": "https://openaccess.iku.edu.tr/entities/publication/8d5a0689-3de0-4533-95b8-d644e8ed84cb/full",
+          "description": "Historical study of the dome's echo, attributed to Sheikh Baha'i; the source notes it contains no measurements.",
+          "person": "Reza Khoeini; Zohreh Torabi",
+          "date": "2016"
+        },
+        {
+          "title": "The acoustic dimension of Paleolithic painted caves",
+          "href": "https://doi.org/10.4000/palethnologie.2072",
+          "description": "Study reports many cave images in the most resonant areas; its voice-based method remains debated.",
+          "person": "Iégor Reznikoff; Michel Dauvois",
+          "date": "From 1988"
+        },
+        {
+          "title": "Understanding the acoustical environment of the Safavid era",
+          "href": "https://dspace.rpi.edu/items/3fdb55a4-5a3e-4226-8e0d-cba6fb9c358a",
+          "description": "Thesis compares the Shah Mosque, Ali Qapu, and Sheikh Lotfollah Mosque on Isfahan's Naqsh-e Jahan Square.",
+          "person": "Rensselaer Polytechnic Institute",
+          "date": "—"
+        },
+        {
+          "title": "Why audiences hear Epidaurus from the back row",
+          "href": "https://www.nature.com/news/2007/070319/full/news070319-16.html",
+          "description": "Researchers propose that ridged limestone seating filters low-frequency crowd noise while reflecting performers' higher frequencies toward the audience.",
+          "person": "Nico Declercq; Cindy Dekeyser; Georgia Tech",
+          "date": "2007"
+        },
+        {
+          "title": "York Minster and Chapter House impulse responses",
+          "href": "https://zenodo.org/record/4040994",
+          "description": "Impulse-response measurements; the Chapter House dataset is publicly available on Zenodo.",
+          "person": "Damian Murphy; AudioLab, University of York; OpenAIR",
+          "date": "Chapter House dataset 2020"
+        }
+      ]
+    },
+    {
+      "id": "sonic-healing",
+      "type": "Sonic Healing",
+      "blurb": "Studying how frequencies and vibration interact with human physiology, ritual, and collective care practices.",
+      "items": [
+        {
+          "title": "110 frequency",
+          "href": "https://doi.org/10.2752/175169608783489099",
+          "description": "The 110 Hz claim traces to resonance measurements in ancient chambers. EEG results are preliminary, and a 2026 study found no frequency-specific effect.",
+          "person": "Robert Jahn, Paul Devereux, and Michael Ibison; Ian Cook, Sarah Pajot, and Andrew Leuchter; Paolo Debertolis",
+          "date": "1996–2026"
+        },
+        {
+          "title": "Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity",
+          "href": "https://doi.org/10.2752/175169608783489099",
+          "description": "Thirty adults heard tones from 90–130 Hz; the 110 Hz condition was associated with a shift in prefrontal activity from left- to right-dominant.",
+          "person": "Ian Cook; Sarah Pajot; Andrew Leuchter; UCLA",
+          "date": "2008"
+        },
+        {
+          "title": "Singing bowl sounds at 40, 73 and 110 Hz",
+          "href": "https://www.frontiersin.org/journals/cognition/articles/10.3389/fcogn.2026.1806052/full",
+          "description": "Study of 59 healthy adults found no effect tied to a specific frequency; arousal dropped in some room shapes regardless of frequency.",
+          "person": "Frontiers in Cognition; individual authors not named in the Resource Library",
+          "date": "2026"
+        },
+        {
+          "title": "Systems of Acoustic Resonance at Ancient Sites and Related Brain Activity",
+          "href": "https://arts.units.it/handle/11368/2830935",
+          "description": "Repeated the earlier EEG design with volunteers hearing 90–120 Hz tones in random order.",
+          "person": "Paolo Debertolis; Gian Carlo Tirelli; Fabrizio Monti; University of Trieste",
+          "date": "2014"
+        },
+        {
+          "title": "Vibrations and natural phenomena at ancient sites affecting brain activity",
+          "href": "https://arts.units.it/handle/11368/2897192",
+          "description": "Reports audiometry and EEG tests in a lab, then repeated with the same volunteers inside an ancient hypogeum in Italy.",
+          "person": "Paolo Debertolis",
+          "date": "2016"
+        }
+      ]
+    },
+    {
+      "id": "urban-noise-and-infrasound",
+      "type": "Urban Noise and Infrasound",
+      "blurb": "Measuring the city's sound, including low-frequency and infrasonic noise.",
+      "items": [
+        {
+          "title": "Infrasound labs and methods",
+          "href": "#",
+          "description": "The source lists outdoor infrasound sensor-design and measurement work at UC San Diego, Ole Miss, and Georgia Tech Research Institute.",
+          "person": "UC San Diego; National Center for Physical Acoustics, University of Mississippi; Georgia Tech Research Institute",
+          "date": "—"
+        },
+        {
+          "title": "SONYC — Sounds of New York City",
+          "href": "#",
+          "description": "NYU sensor network and machine-learning project for monitoring New York City noise.",
+          "person": "SONYC; New York University",
+          "date": "Launched 2016"
+        }
+      ]
+    },
+    {
+      "id": "sound-science-methodologies",
+      "type": "Sound Science Methodologies",
+      "blurb": "How to measure, record, preserve and document sound: the methods every other section depends on.",
+      "items": [
+        {
+          "title": "Aural Heritage protocol",
+          "href": "https://repository.belmont.edu/auralheritage",
+          "description": "Method guide for measuring and recreating how a space or system sounds.",
+          "person": "Aural Heritage protocol; NEH-funded project",
+          "date": "NEH project from 2019"
+        },
+        {
+          "title": "How to Conduct an Archaeoacoustic Study of Rock Art Sites",
+          "href": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CA8D9F10F654D095D03EA5984B10A121",
+          "description": "Step-by-step outdoor protocol using impulse responses and listening notes to record and analyze open-air site acoustics.",
+          "person": "Artsoundscapes; Advances in Archaeological Practice",
+          "date": "2026"
+        },
+        {
+          "title": "OpenAIR library",
+          "href": "https://www.openair.hosted.york.ac.uk/?page_id=2",
+          "description": "Open dataset of heritage-site impulse responses and measured acoustic parameters.",
+          "person": "OpenAIR; AudioLab, University of York; Damian Murphy",
+          "date": "Since about 2010"
+        },
+        {
+          "title": "Oral History Association Principles and Best Practices",
+          "href": "https://oralhistory.org/principles-and-best-practices-revised-2018/",
+          "description": "Principles for oral-history interviews, consent, and fieldwork; paired in the source with the Library of Congress fieldwork guide.",
+          "person": "Oral History Association; Library of Congress",
+          "date": "2018"
+        }
+      ]
+    },
+    {
+      "id": "networks-and-hubs",
+      "type": "Networks and hubs",
+      "blurb": "Cross-cutting organizations and platforms connecting sound system culture, archaeoacoustics, urban noise science, and critical sound studies.",
+      "items": [
+        {
+          "title": "Jennifer Lynn Stoever / Sounding Out!",
+          "href": "https://soundstudiesblog.com/jennifer-stoever/",
+          "description": "Critical sound studies on race and listening; Stoever wrote The Sonic Color Line and edits Sounding Out!.",
+          "person": "Jennifer Lynn Stoever; Sounding Out!",
+          "date": "Blog since 2009; book 2016"
+        },
+        {
+          "title": "Sonic Acts",
+          "href": "https://sonicacts.com/about",
+          "description": "Amsterdam-based art, science, and theory organization born from electronic music, with a biennial festival and online research portal.",
+          "person": "Sonic Acts",
+          "date": "—"
+        },
+        {
+          "title": "SOUND+ Network / Sound Studies Lab",
+          "href": "https://www.soundstudieslab.org/expanding-transdisciplinary-sound-studies/",
+          "description": "Academic network bridging humanities sound studies and the sciences.",
+          "person": "SOUND+ Network; Sound Studies Lab",
+          "date": "—"
+        },
+        {
+          "title": "UK Acoustics Network",
+          "href": "https://acoustics.ac.uk/resources/page/24/",
+          "description": "Directory for the acoustics science and engineering community.",
+          "person": "UK Acoustics Network",
+          "date": "—"
+        },
+        {
+          "title": "World Forum for Acoustic Ecology",
+          "href": "#",
+          "description": "Soundscape and listening network with a long resource list compiled by its president.",
+          "person": "World Forum for Acoustic Ecology; Eric Leonardson",
+          "date": "—"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "articlesDataSourceId": "41bae2a3-d440-8088-8aa4-000b7bd3f460",
+    "typesDataSourceId": "420ae2a3-d440-8052-b43a-000b533c5819",
+    "articleCount": 106,
+    "typeCount": 9,
+    "live": true
+  }
+}
